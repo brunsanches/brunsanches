@@ -82,4 +82,4 @@ Protótipo desenvolvido em equipe em um hackathon na USP para preservar o conhec
 
 ## Contato
 
-Quer conversar sobre dados, automação ou algum dos projetos? Me encontre no [LinkedIn](https://www.linkedin.com/in/bruno-dos-santos-sanches/) ou escreva por [email](mailto:brunosanches0816@gmail.com).
+Quer conversar sobre dados, automação ou algum dos projetos? Me encontre no [LinkedIn](https://www.linkedin.com/in/bruno-dos-santos-sanches/) ou escreva por [email](mailto:brunosanches0816@gmail.com): **brunosanches0816@gmail.com**.
