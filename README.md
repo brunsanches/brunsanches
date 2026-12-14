@@ -23,7 +23,6 @@ Tenho 18 anos, curso Engenharia de Software na UNICID e fui estagiário de TI na
 Sou Jovem Aprendiz em BI na V.tal, onde trabalho com Power BI, Power Automate e IA.  
 Participei do programa Carreira de Excelência (Na Prática).  
 Busco oportunidades para me desenvolver continuamente, seja em hackathons, workshops e praticando a leitura de livros.  
-Atualmente busco estágio em Engenharia de Dados, BI ou Analytics em bancos e fintechs.
 
 **[Conheça meu portfólio](https://brunsanches.github.io/portfolio/)**
 
