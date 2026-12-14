@@ -25,6 +25,8 @@ Participei do programa Carreira de Excelência (Na Prática).
 Busco oportunidades para me desenvolver continuamente, seja em hackathons, workshops e praticando a leitura de livros.  
 Atualmente busco estágio em Engenharia de Dados, BI ou Analytics em bancos e fintechs.
 
+**[Conheça meu portfólio](https://brunsanches.github.io/portfolio/)**
+
 ## Projetos em Destaque
 
 ### Saneducoin · Educação Financeira Gamificada
