@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://brunsanches.github.io/portfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0969DA?style=flat-square" alt="Ver portfólio"></a>
+</p>
+
+<p align="center">
   <strong>Engenharia de Software · Business Intelligence &amp; Dados · Automação &amp; IA</strong><br>
   São Paulo/SP
 </p>
