@@ -32,7 +32,7 @@ Busco oportunidades para me desenvolver continuamente, seja em hackathons, works
 
 MVP mobile first de educação financeira gamificada, criado com engenharia de prompt no Lovable. A proposta é tornar o aprendizado sobre dinheiro mais prático com trilhas de aulas, quizzes e XP, simuladores de juros compostos e de independência financeira e um comparador de renda fixa.
 
-O Saneducoin ficou no **Top 3 “Saltos” nacionais** do programa Carreira de Excelência (Na Prática / Fundação Estudar), entre mais de 960 alunos.
+O Saneducoin ficou no **Top 3 “Saltos” nacionais** do programa Carreira de Excelência (Na Prática / Fundação Estudar), entre mais de 950 alunos.
 
 **Stack:** TypeScript, React e Tailwind CSS.  
 [Experimentar o app](https://saneducoin.lovable.app) · [Ver repositório](https://github.com/brunsanches/saneducoin)
