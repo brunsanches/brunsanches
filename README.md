@@ -13,16 +13,15 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bruno-dos-santos-sanches/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0969DA?style=flat-square" alt="LinkedIn"></a>
-  <a href="mailto:brunosanches0816@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-57606A?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="mailto:brunosanchesportfolio@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-57606A?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
   <a href="https://saneducoin.lovable.app"><img src="https://img.shields.io/badge/Saneducoin-Abrir%20app-1A7F37?style=flat-square" alt="Saneducoin · abrir app"></a>
 </p>
 
 ## Sobre mim
 
 Tenho 18 anos, curso Engenharia de Software na UNICID e fui estagiário de TI na Sekai Distribuidora.  
-Sou Jovem Aprendiz em BI na V.tal, onde trabalho com Power BI, Power Automate e IA.  
+Sou Jovem Aprendiz em BI na V.tal, onde desenvolvo dashboards em Power BI e automatizo processos com Power Automate.<br>
 Participei do programa Carreira de Excelência (Na Prática).  
-Busco oportunidades para me desenvolver continuamente, seja em hackathons, workshops e praticando a leitura de livros.  
 
 **[Conheça meu portfólio](https://brunsanches.github.io/portfolio/)**
 
@@ -54,11 +53,11 @@ Protótipo desenvolvido em equipe em um hackathon na USP para preservar o conhec
 
 ## Experiência & Outro Projeto
 
-**V.tal** · Jovem Aprendiz em BI (ago/2026 a atual): Power BI, Power Automate e IA aplicada a rotinas de BI.
+**V.tal** · Jovem Aprendiz em BI (ago/2026 a atual): dashboards em Power BI e classificação de PDFs por regras de pontuação com Power Automate e Power Automate Desktop.
 
 **Sekai Distribuidora** · Estagiário de TI (mar a jul/2026): automação de pedidos e estoque com Python, Pandas, MariaDB e ERP MagoWeb.
 
-**[Gerador de Etiquetas em PDF](https://github.com/brunsanches/pdf-barcode-generator)** · Automação criada na Sekai com Python, Pandas e ReportLab para gerar etiquetas Code128 padronizadas a partir de planilhas Excel.
+**[Gerador de Etiquetas em PDF](https://github.com/brunsanches/pdf-barcode-generator)** · Automação criada na Sekai com Python, Pandas e ReportLab. Processou 3.800 registros de inventário e gerou mais de 4.000 etiquetas Code128 padronizadas em minutos.
 
 ## Stack & Ferramentas
 
@@ -66,6 +65,7 @@ Protótipo desenvolvido em equipe em um hackathon na USP para preservar o conhec
 ![Power BI](https://img.shields.io/badge/Power%20BI-825000?style=flat-square)
 ![SQL](https://img.shields.io/badge/SQL-0969DA?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas-433878?style=flat-square)
+![ETL](https://img.shields.io/badge/ETL-006B65?style=flat-square)
 ![Excel](https://img.shields.io/badge/Excel-1A7F37?style=flat-square)
 
 **Desenvolvimento & Automação**  
@@ -87,4 +87,4 @@ Protótipo desenvolvido em equipe em um hackathon na USP para preservar o conhec
 
 ## Contato
 
-Quer conversar sobre dados, automação ou algum dos projetos? Me encontre no [LinkedIn](https://www.linkedin.com/in/bruno-dos-santos-sanches/) ou escreva por [email](mailto:brunosanches0816@gmail.com).
+Quer conversar sobre dados, automação ou algum dos projetos? Me encontre no [LinkedIn](https://www.linkedin.com/in/bruno-dos-santos-sanches/) ou escreva por [email](mailto:brunosanchesportfolio@gmail.com).
